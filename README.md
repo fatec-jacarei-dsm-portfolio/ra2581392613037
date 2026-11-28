@@ -2,7 +2,7 @@
 
 **Aluno:** Vinicius Guin Okabe Kenmochi  
 **Curso:** Desenvolvimento de Software Multiplataforma  
-**Turma:** 1° Semestre de 2026
+**Turma:** 2° Semestre de 2026
 
 ---
 
