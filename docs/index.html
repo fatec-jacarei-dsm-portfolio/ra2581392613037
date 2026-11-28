@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinicius Guin | Estudante de Desenvolvimento Full-Stack</title>
+    <meta name="description" content="Portfólio de Vinicius Guin, estudante de Desenvolvimento de Software Multiplataforma na FATEC, em busca de estágio em desenvolvimento Full-Stack com foco em Cibersegurança.">
+    <meta name="author" content="Vinicius Guin">
+    <meta name="theme-color" content="#07080b">
+    <meta name="color-scheme" content="dark light">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Vinicius Guin",
+      "jobTitle": "Estudante de Desenvolvimento de Software Multiplataforma",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "FATEC" },
+      "knowsAbout": ["Desenvolvimento Full-Stack", "JavaScript", "TypeScript", "React", "Node.js", "PostgreSQL", "Docker", "Cibersegurança"],
+      "sameAs": ["https://github.com/ViniciusGuin", "https://www.linkedin.com/in/vinicius-guin/"]
+    }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Vinicius Guin | Estudante de Desenvolvimento Full-Stack">
+    <meta property="og:description" content="Projetos, formação e objetivos de Vinicius Guin, em busca de estágio Full-Stack com foco em Cibersegurança.">
+    <meta property="og:image" content="./assets/img/profile/profile.webp">
+    <script>document.documentElement.classList.add('js','is-loading');</script>
+    <link rel="preload" href="./assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="./assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Ir para o conteúdo</a>
+
+    <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Carregando portfólio">
+        <div class="loader-inner">
+            <div class="loader-stage" aria-hidden="true">
+                <div class="loader-board" id="loaderBoard"></div>
+                <div class="loader-mark"><span>V</span><em>G</em></div>
+            </div>
+            <div class="loader-meta" aria-hidden="true">
+                <div class="loader-row"><span>Carregando portfólio</span><span class="loader-count" id="loaderCount">000</span></div>
+                <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div><div class="loader-head" id="loaderHead"></div></div>
+                <div class="loader-files"><span>a</span><span>b</span><span>c</span><span>d</span><span>e</span><span>f</span><span>g</span><span>h</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+    <div class="bg-grain" aria-hidden="true"></div>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+        </div>
+
+        <ul class="sidebar-nav" id="sidebarNav">
+            <div class="active-ball-indicator" id="ballIndicator"></div>
+
+            <li class="sidebar-item active" data-section="hero">
+                <a href="#hero" class="sidebar-link" title="Início" aria-label="Início">
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </a>
+            </li>
+            <li class="sidebar-item" data-section="sobre">
+                <a href="#sobre" class="sidebar-link" title="Sobre Mim" aria-label="Sobre Mim">
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </a>
+            </li>
+            <li class="sidebar-item" data-section="projetos">
+                <a href="#projetos" class="sidebar-link" title="Projetos" aria-label="Projetos">
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </a>
+            </li>
+            <li class="sidebar-item" data-section="jornada">
+                <a href="#jornada" class="sidebar-link" title="Jornada" aria-label="Jornada">
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                </a>
+            </li>
+            <li class="sidebar-item" data-section="contato">
+                <a href="#contato" class="sidebar-link" title="Contato" aria-label="Contato">
+                    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </li>
+        </ul>
+
+        <button class="theme-toggle-btn" id="themeToggleBtn" title="Alternar Tema" aria-label="Alternar tema claro/escuro">
+            <svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+    </aside>
+
+    <main class="main-wrapper" id="main">
+        <div class="container">
+
+            <section class="hero" id="hero">
+                <div class="hero-text">
+                    <div class="hero-badge" style="--i:0">
+                        <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        <span>Estudante de Programação Full-Stack</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span class="line"><span class="line-inner" style="--i:0">Olá, eu sou</span></span>
+                        <span class="line"><span class="line-inner" style="--i:1"><em class="highlight" id="userName">Vinicius Guin</em></span></span>
+                    </h1>
+
+                    <p class="hero-pitch" style="--i:3">
+                        <strong>Cursando DSM na FATEC e em busca de estágio Full-Stack.</strong> Construo uma base técnica sólida com estudo constante e projetos reais, com interesse em Cibersegurança.
+                    </p>
+
+                    <div class="hero-actions" style="--i:4">
+                        <div class="btn-group-social">
+                            <a href="#projetos" class="btn btn-primary">
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                                Ver Projetos
+                            </a>
+                            <a href="https://github.com/ViniciusGuin" target="_blank" rel="noopener" class="btn btn-social">
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/vinicius-guin/" target="_blank" rel="noopener" class="btn btn-social">
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-scroll-cue" style="--i:6" aria-hidden="true"><i></i><span>Role</span></div>
+            </section>
+
+            <section id="sobre">
+                <div class="section-title-wrapper">
+                    <div class="section-heading"><span class="section-index" aria-hidden="true">01</span><h2 class="section-title">Sobre Mim</h2></div>
+                </div>
+
+                <div class="about-header-grid">
+                    <div class="about-side">
+                        <div class="profile-photo-container">
+                            <img src="assets/img/profile/profile.webp" alt="Foto de Vinicius Guin" class="profile-photo" width="628" height="640">
+                        </div>
+
+                        <button type="button" class="achievements-btn" id="chessAchievementsBtn" aria-haspopup="dialog">
+                            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+                            Conquistas no Xadrez
+                        </button>
+
+                        <div class="ratings-box">
+                            <h3 class="ratings-title">Ratings de Xadrez</h3>
+                            <div class="rating-item">
+                                <span class="rating-label">Nacional (CBX)</span>
+                                <span class="rating-value">1808</span>
+                            </div>
+                            <div class="rating-item">
+                                <span class="rating-label">Internacional (FIDE)</span>
+                                <span class="rating-value">1598</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-bio">
+                        <p>
+                            Sou estudante de Desenvolvimento de Software Multiplataforma, com foco em tecnologias full-stack. Dedico-me ao estudo contínuo de novas ferramentas e à aplicação prática desses conhecimentos no desenvolvimento de projetos. 
+                        </p>
+                        <br>
+                        <p>
+                            Meu objetivo atual é consolidar os fundamentos abordados ao longo da graduação antes de avançar para tecnologias e ferramentas mais avançadas.
+                        </p>
+                        <br>
+                        <p>
+                            Fora da programação, sou enxadrista: tenho 8 pódios em campeonatos escolares, regionais e locais, incluindo um título por equipe no JEESP e um desempenho invicto na FENAI, e atualmente sigo disputando torneios regionais. A prática do xadrez desenvolveu meu raciocínio estratégico, disciplina e capacidade de tomada de decisão, competências que aplico na resolução de problemas.
+                        </p>
+
+                        <div class="objectives-box">
+                            <h3 class="objectives-title">
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                                Objetivos & Áreas de Interesse
+                            </h3>
+                            <p>Busco uma oportunidade de estágio na área de desenvolvimento Full-Stack, com interesse particular em aprofundar conhecimentos em Cibersegurança.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-extra-wrapper" id="aboutExpandedContent">
+                    <div class="about-extra-grid">
+                        <div class="card">
+                            <h3>Conhecimentos Técnicos</h3>
+                            <div class="skills-grid" id="skillsGrid"></div>
+                        </div>
+
+                        <div class="card">
+                            <h3>Cursos & Certificações</h3>
+                            <ul class="cert-list">
+                                <li class="cert-item"><span>Certificate EducationFirst Level 16 - Upper Advanced - CEFR Level C2 - 10 de Outubro de 2024</span></li>
+                                <li class="cert-item"><span>Certificado de Git oferecido pelo Cursa - 12 de Fevereiro de 2026</span></li>
+                                <li class="cert-item"><span>Certificado ITE 7.01 oferecido pelo Cisco Networking Academy - 18 de Julho de 2026</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="card">
+                            <h3>Formação Acadêmica</h3>
+                            <ul class="cert-list">
+                                <li class="cert-item">
+                                    <span><strong>E.E. Profª Amância Dias Sampaio:</strong> Ensino médio completo — 2025</span>
+                                </li>
+                                <li class="cert-item">
+                                    <span><strong>FATEC:</strong> Desenvolvimento de Software Multiplataforma — 2º Semestre</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="card">
+                            <h3>Idiomas</h3>
+                            <ul class="cert-list">
+                                <li class="cert-item"><span><strong>Português:</strong> Nativo</span></li>
+                                <li class="cert-item"><span><strong>Espanhol:</strong> Nível Avançado</span></li>
+                                <li class="cert-item"><span><strong>Inglês:</strong> Intermediário — leitura, escrita e compreensão auditiva sólidas; conversação em desenvolvimento</span></li>
+                                <li class="cert-item"><span><strong>Japonês:</strong> Nível Iniciante</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="card card-span-2">
+                            <h3>Hobbies & Interesses</h3>
+                            <p class="hobbies-text">Xadrez, aprendizado contínuo, desenho, jogos de lógica e Cibersegurança.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projetos">
+                <div class="section-title-wrapper">
+                    <div class="section-heading"><span class="section-index" aria-hidden="true">02</span><h2 class="section-title">Projetos Desenvolvidos</h2></div>
+                </div>
+
+                <div class="project-filters" id="projectFilters">
+                    <button class="filter-btn active" data-filter="todos">Todos</button>
+                    <button class="filter-btn" data-filter="academico">Acadêmicos</button>
+                    <button class="filter-btn" data-filter="profissional">Profissionais</button>
+                    <button class="filter-btn" data-filter="pessoal">Pessoais</button>
+                </div>
+
+                <div class="projects-grid" id="projectsContainer"></div>
+                <noscript><p class="projects-empty">Ative o JavaScript para ver os projetos ou acesse meu <a href="https://github.com/ViniciusGuin" rel="noopener">GitHub</a>.</p></noscript>
+                <p class="projects-empty" id="projectsEmpty" style="display:none;">Nenhum projeto cadastrado nessa categoria ainda.</p>
+            </section>
+
+            <section id="jornada">
+                <div class="section-title-wrapper">
+                    <div class="section-heading"><span class="section-index" aria-hidden="true">03</span><h2 class="section-title">Jornada de Estudos</h2></div>
+                    <div class="journey-controls">
+                        <button class="journey-arrow-btn" id="journeyPrevBtn" title="Anterior" aria-label="Fase anterior">&lt;</button>
+                        <button class="journey-arrow-btn" id="journeyNextBtn" title="Próximo" aria-label="Próxima fase">&gt;</button>
+                    </div>
+                </div>
+
+                <div class="journey-horizontal" id="journeyScrollContainer">
+                    <div class="journey-phase-card">
+                        <span class="phase-number">Fase 01</span>
+                        <h3 class="phase-title">Fundamentos de HTML, CSS e JavaScript</h3>
+                        <p class="phase-desc">Primeiro contato com programação ainda no Ensino Médio, através de HTML, CSS e JavaScript, o que despertou o interesse pela área de Tecnologia da Informação.</p>
+                    </div>
+
+                    <div class="journey-phase-card">
+                        <span class="phase-number">Fase 02</span>
+                        <h3 class="phase-title">Aprofundamento em Desenvolvimento Web e Versionamento</h3>
+                        <p class="phase-desc">Aprofundamento em HTML, CSS e JavaScript, controle de versão com Git e elaboração de documentação técnica de projetos.</p>
+                    </div>
+
+                    <div class="journey-phase-card">
+                        <span class="phase-number">Fase 03</span>
+                        <h3 class="phase-title">TypeScript, Docker e Aprofundamento Técnico</h3>
+                        <p class="phase-desc">Estudo de novas tecnologias, incluindo TypeScript e Docker, com foco na consolidação de conhecimentos técnicos.</p>
+                    </div>
+
+                    <div class="journey-phase-card is-current">
+                        <span class="phase-number">Fase 04</span>
+                        <h3 class="phase-title">Cibersegurança e Engenharia de Software</h3>
+                        <p class="phase-desc">Em andamento: estudo de cibersegurança, preparação para certificações da área e aprofundamento em engenharia de software.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contato">
+                <div class="section-title-wrapper">
+                    <div class="section-heading"><span class="section-index" aria-hidden="true">04</span><h2 class="section-title">Entre em Contato</h2></div>
+                </div>
+
+                <div class="contact-direct-grid">
+                    <a href="https://github.com/ViniciusGuin" target="_blank" rel="noopener" class="contact-card-btn">
+                        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/vinicius-guin/" target="_blank" rel="noopener" class="contact-card-btn">
+                        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+                <p class="contact-note">Para contato, utilize o LinkedIn ou o GitHub.</p>
+                <!-- TODO: quando tiver e-mail profissional, adicione um botão: <a href="mailto:SEU@EMAIL" class="contact-card-btn"><span>E-mail</span></a> -->
+            </section>
+
+        </div>
+    </main>
+
+    <dialog class="achievements-modal" id="chessModal" aria-labelledby="chessModalTitle">
+        <div class="achievements-panel">
+            <div class="achievements-header">
+                <h3 id="chessModalTitle">Conquistas no Xadrez</h3>
+                <button type="button" class="achievements-close" id="chessModalClose" aria-label="Fechar painel">&times;</button>
+            </div>
+            <div class="achievements-summary" id="chessSummary"></div>
+            <div class="achievements-list" id="chessList"></div>
+        </div>
+    </dialog>
+
+    <footer>
+        <p>© 2026 Vinicius Guin. Desenvolvido com HTML, CSS e JavaScript</p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
